@@ -1,6 +1,6 @@
 // Offline support. The two placeholders are filled in by vite.config.ts.
-const VERSION = "28b9e9505c78";
-const FILES = ["./","assets/cv.worker-B-HXl_7q.js","assets/Editor-CfEOv7uf.js","assets/Help-CPF3ULvK.js","assets/index-BF9-ibY9.js","assets/index-BR2VSPz-.css","assets/jszip.min-BlmUKQeE.js","assets/pdf-DMamtlx1.js","assets/pdf.worker.min-BPK52Uye.js","assets/pdf.worker.min-CIqJB0yW.mjs","assets/Scan-C75HswP6.js","assets/Settings-Dt7nHdne.js","assets/src-DU3FApyB.js","assets/triangle-exclamation-point-CPTCM2g0.js","fonts/glyphless.ttf","icons/icon-180.png","icons/icon-192.png","icons/icon-32.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/screen-pc.png","icons/screen-phone.png","index.html","manifest.webmanifest","vendor/ai/corners.ort","vendor/ai/ort-wasm.js","vendor/ai/ort-wasm.wasm","vendor/ai/ort.js","vendor/opencv.js"];
+const VERSION = "ae52ef1b4bb9";
+const FILES = ["./","assets/cv.worker-Dnm6FMRG.js","assets/Editor-QIoTf9gs.js","assets/Help-DtJqwRQh.js","assets/index-BdO5wTmG.js","assets/index-DbkI70Bw.css","assets/jszip.min-C6-EQZU1.js","assets/pdf-DMamtlx1.js","assets/pdf.worker.min-BPK52Uye.js","assets/pdf.worker.min-CIqJB0yW.mjs","assets/Scan-BQZ1sHY7.js","assets/Settings-BgQ6uxQX.js","assets/src-BiBG_luq.js","assets/triangle-exclamation-point-CTWN0yxH.js","fonts/glyphless.ttf","icons/icon-180.png","icons/icon-192.png","icons/icon-32.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/screen-pc.png","icons/screen-phone.png","index.html","manifest.webmanifest","vendor/ai/corners.ort","vendor/ai/ort-wasm.js","vendor/ai/ort-wasm.wasm","vendor/ai/ort.js","vendor/opencv.js"];
 const CACHE = `vdm-${VERSION}`;
 
 self.addEventListener('install', (e) => {
